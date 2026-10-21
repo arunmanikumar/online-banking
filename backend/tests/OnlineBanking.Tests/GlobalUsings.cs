@@ -1,0 +1,10 @@
+global using System.Net;
+global using System.Net.Http.Json;
+global using Microsoft.AspNetCore.Mvc.Testing;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.DependencyInjection;
+global using Xunit;
+global using OnlineBanking.Api.Data;
+global using OnlineBanking.Api.Domain;
+global using OnlineBanking.Api.Features.Accounts;
+global using OnlineBanking.Api.Features.Transfers;
